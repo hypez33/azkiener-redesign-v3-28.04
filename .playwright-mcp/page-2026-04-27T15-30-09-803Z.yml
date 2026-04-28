@@ -1,0 +1,191 @@
+- generic [active] [ref=e1]:
+  - link "Zum Inhalt springen" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "Zur Startseite" [ref=e5] [cursor=pointer]:
+        - /url: index.html
+        - img "F.A.M. Autohaus Kiener Logo" [ref=e6]
+        - generic [ref=e7]:
+          - generic [ref=e8]: Autozentrum Kiener
+          - generic [ref=e9]: Der Gebrauchtwagen-Spezialist in Ladenburg
+      - navigation "Hauptnavigation" [ref=e10]:
+        - link "Service" [ref=e11] [cursor=pointer]:
+          - /url: index.html#services
+        - link "Finanzierung" [ref=e12] [cursor=pointer]:
+          - /url: index.html#finanzierung
+        - link "Über uns" [ref=e13] [cursor=pointer]:
+          - /url: index.html#ueber
+        - link "Fahrzeuge" [ref=e14] [cursor=pointer]:
+          - /url: fahrzeuge.html
+        - link "Kontakt" [ref=e15] [cursor=pointer]:
+          - /url: kontakt.php
+  - main [ref=e16]:
+    - region "Aktuelle Fahrzeuge" [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - paragraph [ref=e21]: Live Bestand
+            - heading "Aktuelle Fahrzeuge" [level=2] [ref=e22]
+          - generic [ref=e23]:
+            - button "Filter zurücksetzen" [ref=e24] [cursor=pointer]
+            - link "Beratung" [ref=e25] [cursor=pointer]:
+              - /url: kontakt.php
+        - generic [ref=e26]:
+          - searchbox "Fahrzeugsuche" [ref=e27]
+          - combobox "Kraftstoff filtern" [ref=e28]:
+            - option "Alle Kraftstoffe" [selected]
+            - option "Benzin"
+            - option "Diesel"
+            - option "Hybrid"
+            - option "Elektrisch"
+          - combobox "Sortierung auswählen" [ref=e29]:
+            - option "Preis ↑" [selected]
+            - option "Preis ↓"
+            - option "Kilometer ↑"
+            - option "Kilometer ↓"
+            - option "Baujahr ↓"
+            - option "Baujahr ↑"
+        - generic [ref=e30]:
+          - article [ref=e31]:
+            - generic [ref=e32]:
+              - link "VW Golf VI" [ref=e33] [cursor=pointer]:
+                - /url: fahrzeug.php?id=446342664
+                - img "VW Golf VI" [ref=e34]
+              - button "Nächstes Bild" [ref=e35] [cursor=pointer]:
+                - img [ref=e36]
+            - generic [ref=e69]:
+              - generic [ref=e70]:
+                - heading "VW Golf VI" [level=3] [ref=e71]
+                - generic [ref=e72]: 5.490 €
+              - paragraph [ref=e73]: 160 Tsd. km · Benzin
+              - paragraph [ref=e74]: Baujahr 2011
+              - generic [ref=e75]:
+                - generic [ref=e76]: Scheckheft · Garantie
+                - link "Details" [ref=e77] [cursor=pointer]:
+                  - /url: fahrzeug.php?id=446342664
+          - article [ref=e78]:
+            - generic [ref=e79]:
+              - link "SEAT Altea XL" [ref=e80] [cursor=pointer]:
+                - /url: fahrzeug.php?id=446262462
+                - img "SEAT Altea XL" [ref=e81]
+              - button "Nächstes Bild" [ref=e82] [cursor=pointer]:
+                - img [ref=e83]
+            - generic [ref=e124]:
+              - generic [ref=e125]:
+                - heading "SEAT Altea XL" [level=3] [ref=e126]
+                - generic [ref=e127]: 7.990 €
+              - paragraph [ref=e128]: 115 Tsd. km · Benzin
+              - paragraph [ref=e129]: Baujahr 2014
+              - generic [ref=e130]:
+                - generic [ref=e131]: Scheckheft · Garantie
+                - link "Details" [ref=e132] [cursor=pointer]:
+                  - /url: fahrzeug.php?id=446262462
+          - article [ref=e133]:
+            - generic [ref=e134]:
+              - link "MINI ONE_CLUBMAN One" [ref=e135] [cursor=pointer]:
+                - /url: fahrzeug.php?id=434351058
+                - img "MINI ONE_CLUBMAN One" [ref=e136]
+              - button "Nächstes Bild" [ref=e137] [cursor=pointer]:
+                - img [ref=e138]
+            - generic [ref=e160]:
+              - generic [ref=e161]:
+                - heading "MINI ONE_CLUBMAN One" [level=3] [ref=e162]
+                - generic [ref=e163]: 8.990 €
+              - paragraph [ref=e164]: 132 Tsd. km · Benzin
+              - paragraph [ref=e165]: Baujahr 2015
+              - generic [ref=e166]:
+                - generic [ref=e167]: Scheckheft · Garantie
+                - link "Details" [ref=e168] [cursor=pointer]:
+                  - /url: fahrzeug.php?id=434351058
+          - article [ref=e169]:
+            - generic [ref=e170]:
+              - link "OPEL Mokka Klima" [ref=e171] [cursor=pointer]:
+                - /url: fahrzeug.php?id=437064369
+                - img "OPEL Mokka Klima" [ref=e172]
+              - button "Nächstes Bild" [ref=e173] [cursor=pointer]:
+                - img [ref=e174]
+            - generic [ref=e197]:
+              - generic [ref=e198]:
+                - heading "OPEL Mokka Klima" [level=3] [ref=e199]
+                - generic [ref=e200]: 8.990 €
+              - paragraph [ref=e201]: 121 Tsd. km · Diesel
+              - paragraph [ref=e202]: Baujahr 2013
+              - generic [ref=e203]:
+                - generic [ref=e204]: Scheckheft · Garantie
+                - link "Details" [ref=e205] [cursor=pointer]:
+                  - /url: fahrzeug.php?id=437064369
+          - article [ref=e206]:
+            - generic [ref=e207]:
+              - link "SEAT Leon SC" [ref=e208] [cursor=pointer]:
+                - /url: fahrzeug.php?id=441940664
+                - img "SEAT Leon SC" [ref=e209]
+              - button "Nächstes Bild" [ref=e210] [cursor=pointer]:
+                - img [ref=e211]
+            - generic [ref=e234]:
+              - generic [ref=e235]:
+                - heading "SEAT Leon SC" [level=3] [ref=e236]
+                - generic [ref=e237]: 9.990 €
+              - paragraph [ref=e238]: 182 Tsd. km · Benzin
+              - paragraph [ref=e239]: Baujahr 2014
+              - generic [ref=e240]:
+                - generic [ref=e241]: Scheckheft · Garantie
+                - link "Details" [ref=e242] [cursor=pointer]:
+                  - /url: fahrzeug.php?id=441940664
+          - article [ref=e243]:
+            - generic [ref=e244]:
+              - link "PEUGEOT 308 SW" [ref=e245] [cursor=pointer]:
+                - /url: fahrzeug.php?id=433070576
+                - img "PEUGEOT 308 SW" [ref=e246]
+              - button "Nächstes Bild" [ref=e247] [cursor=pointer]:
+                - img [ref=e248]
+            - generic [ref=e271]:
+              - generic [ref=e272]:
+                - heading "PEUGEOT 308 SW" [level=3] [ref=e273]
+                - generic [ref=e274]: 9.990 €
+              - paragraph [ref=e275]: 103 Tsd. km · Benzin
+              - paragraph [ref=e276]: Baujahr 2015
+              - generic [ref=e277]:
+                - generic [ref=e278]: Scheckheft · Garantie
+                - link "Details" [ref=e279] [cursor=pointer]:
+                  - /url: fahrzeug.php?id=433070576
+        - button "Mehr laden" [ref=e281] [cursor=pointer]
+  - contentinfo [ref=e282]:
+    - generic [ref=e283]:
+      - generic [ref=e284]:
+        - generic [ref=e285]: Autozentrum Kiener
+        - paragraph [ref=e286]: Ihr Partner für Gebrauchtwagen, Service & Finanzierung in Ladenburg.
+      - generic [ref=e287]:
+        - generic [ref=e288]: Rechtliches
+        - list [ref=e289]:
+          - listitem [ref=e290]:
+            - link "Impressum" [ref=e291] [cursor=pointer]:
+              - /url: impressum.html
+          - listitem [ref=e292]:
+            - link "Datenschutz" [ref=e293] [cursor=pointer]:
+              - /url: datenschutz.html
+          - listitem [ref=e294]:
+            - button "Cookie-Einstellungen" [ref=e295] [cursor=pointer]
+      - generic [ref=e296]:
+        - generic [ref=e297]: Kontakt
+        - list [ref=e298]:
+          - listitem [ref=e299]:
+            - link "06203 - 9 30 24 50" [ref=e300] [cursor=pointer]:
+              - /url: tel:+4962039302450
+          - listitem [ref=e301]:
+            - link "0151 - 74 50 93 28" [ref=e302] [cursor=pointer]:
+              - /url: tel:+4915174509328
+          - listitem [ref=e303]:
+            - link "azkiener@gmx.de" [ref=e304] [cursor=pointer]:
+              - /url: mailto:azkiener@gmx.de
+          - listitem [ref=e305]: Wallstadter Straße 49/1 · 68526 Ladenburg
+      - generic [ref=e306]:
+        - generic [ref=e307]: Newsletter
+        - generic [ref=e308]:
+          - textbox "Newsletter E-Mail" [ref=e309]:
+            - /placeholder: Ihre E-Mail
+          - button "Anmelden" [ref=e310] [cursor=pointer]
+        - status
+    - generic [ref=e311]: "Besucher: gesamt 11.759 · letzte 30 Tage 987"
+    - generic [ref=e312]: © 2026 F.A.M. Autohaus Kiener GmbH & Co. KG
+  - button "Nach oben": ↑

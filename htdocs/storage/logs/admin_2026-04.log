@@ -1,0 +1,5 @@
+{"timestamp":"2026-04-13T15:15:46+02:00","action":"login_success","user":"admin","ip":"87.180.47.185","data":{"username":"admin","ip":"87.180.47.185"}}
+{"timestamp":"2026-04-20T14:28:12+02:00","action":"login_success","user":"admin","ip":"87.180.47.185","data":{"username":"admin","ip":"87.180.47.185"}}
+{"timestamp":"2026-04-28T15:27:40+00:00","action":"login_failed","user":"anonymous","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/147.0.0.0 Safari\/537.36"}}
+{"timestamp":"2026-04-28T15:27:45+00:00","action":"login_failed","user":"anonymous","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/147.0.0.0 Safari\/537.36"}}
+{"timestamp":"2026-04-28T15:28:15+00:00","action":"login_failed","user":"anonymous","ip":"127.0.0.1","data":{"username":"admin","ip":"127.0.0.1","user_agent":"Mozilla\/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit\/537.36 (KHTML, like Gecko) Chrome\/147.0.0.0 Safari\/537.36"}}

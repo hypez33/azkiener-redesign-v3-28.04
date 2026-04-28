@@ -1,0 +1,243 @@
+- generic [active] [ref=e1]:
+  - link "Zum Inhalt springen" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "Zur Startseite" [ref=e5] [cursor=pointer]:
+        - /url: index.html
+        - img "F.A.M. Autohaus Kiener Logo" [ref=e6]
+        - generic [ref=e7]:
+          - generic [ref=e8]: Autozentrum Kiener
+          - generic [ref=e9]: Der Gebrauchtwagen-Spezialist in Ladenburg
+      - navigation "Hauptnavigation" [ref=e10]:
+        - link "Fahrzeuge" [ref=e11] [cursor=pointer]:
+          - /url: fahrzeuge.html
+        - link "Service" [ref=e12] [cursor=pointer]:
+          - /url: index.html#services
+        - link "Finanzierung" [ref=e13] [cursor=pointer]:
+          - /url: index.html#finanzierung
+        - link "Über uns" [ref=e14] [cursor=pointer]:
+          - /url: index.html#ueber
+        - link "Kontakt" [ref=e15] [cursor=pointer]:
+          - /url: kontakt.php
+  - main [ref=e16]:
+    - navigation "Breadcrumb" [ref=e17]:
+      - list [ref=e18]:
+        - listitem [ref=e19]:
+          - link "Startseite" [ref=e20] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e21]: ›
+        - listitem [ref=e22]:
+          - link "Fahrzeuge" [ref=e23] [cursor=pointer]:
+            - /url: fahrzeuge.html
+        - listitem [ref=e24]: ›
+        - listitem [ref=e25]: VW Golf VI Style Klima*S-Dach*Sitzh*Bluet*Allwetter
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - generic [ref=e30]:
+            - img "VW Golf VI Style Klima*S-Dach*Sitzh*Bluet*Allwetter" [ref=e31]
+            - button "Vollbild öffnen" [ref=e32] [cursor=pointer]:
+              - img [ref=e33]
+            - generic [ref=e35]: 1 / 30
+          - generic [ref=e36]:
+            - button "Vorherige Bilder anzeigen" [disabled] [ref=e37]:
+              - img [ref=e38]
+            - generic [ref=e40]:
+              - button "Bild 1 auswählen" [ref=e41] [cursor=pointer]:
+                - img "Bild 1" [ref=e42]
+              - button "Bild 2 auswählen" [ref=e43] [cursor=pointer]:
+                - img "Bild 2" [ref=e44]
+              - button "Bild 3 auswählen" [ref=e45] [cursor=pointer]:
+                - img "Bild 3" [ref=e46]
+              - button "Bild 4 auswählen" [ref=e47] [cursor=pointer]:
+                - img "Bild 4" [ref=e48]
+              - button "Bild 5 auswählen" [ref=e49] [cursor=pointer]:
+                - img "Bild 5" [ref=e50]
+              - button "Bild 6 auswählen" [ref=e51] [cursor=pointer]:
+                - img "Bild 6" [ref=e52]
+              - button "Bild 7 auswählen" [ref=e53] [cursor=pointer]:
+                - img "Bild 7" [ref=e54]
+              - button "Bild 8 auswählen" [ref=e55] [cursor=pointer]:
+                - img "Bild 8" [ref=e56]
+              - button "Bild 9 auswählen" [ref=e57] [cursor=pointer]:
+                - img "Bild 9" [ref=e58]
+              - button "Bild 10 auswählen" [ref=e59] [cursor=pointer]:
+                - img "Bild 10" [ref=e60]
+              - button "Bild 11 auswählen" [ref=e61] [cursor=pointer]:
+                - img "Bild 11" [ref=e62]
+              - button "Bild 12 auswählen" [ref=e63] [cursor=pointer]:
+                - img "Bild 12" [ref=e64]
+              - button "Bild 13 auswählen" [ref=e65] [cursor=pointer]:
+                - img "Bild 13" [ref=e66]
+              - button "Bild 14 auswählen" [ref=e67] [cursor=pointer]:
+                - img "Bild 14" [ref=e68]
+              - button "Bild 15 auswählen" [ref=e69] [cursor=pointer]:
+                - img "Bild 15" [ref=e70]
+              - button "Bild 16 auswählen" [ref=e71] [cursor=pointer]:
+                - img "Bild 16" [ref=e72]
+              - button "Bild 17 auswählen" [ref=e73] [cursor=pointer]:
+                - img "Bild 17" [ref=e74]
+              - button "Bild 18 auswählen" [ref=e75] [cursor=pointer]:
+                - img "Bild 18" [ref=e76]
+              - button "Bild 19 auswählen" [ref=e77] [cursor=pointer]:
+                - img "Bild 19" [ref=e78]
+              - button "Bild 20 auswählen" [ref=e79] [cursor=pointer]:
+                - img "Bild 20" [ref=e80]
+              - button "Bild 21 auswählen" [ref=e81] [cursor=pointer]:
+                - img "Bild 21" [ref=e82]
+              - button "Bild 22 auswählen" [ref=e83] [cursor=pointer]:
+                - img "Bild 22" [ref=e84]
+              - button "Bild 23 auswählen" [ref=e85] [cursor=pointer]:
+                - img "Bild 23" [ref=e86]
+              - button "Bild 24 auswählen" [ref=e87] [cursor=pointer]:
+                - img "Bild 24" [ref=e88]
+              - button "Bild 25 auswählen" [ref=e89] [cursor=pointer]:
+                - img "Bild 25" [ref=e90]
+              - button "Bild 26 auswählen" [ref=e91] [cursor=pointer]:
+                - img "Bild 26" [ref=e92]
+              - button "Bild 27 auswählen" [ref=e93] [cursor=pointer]:
+                - img "Bild 27" [ref=e94]
+              - button "Bild 28 auswählen" [ref=e95] [cursor=pointer]:
+                - img "Bild 28" [ref=e96]
+              - button "Bild 29 auswählen" [ref=e97] [cursor=pointer]:
+                - img "Bild 29" [ref=e98]
+              - button "Bild 30 auswählen" [ref=e99] [cursor=pointer]:
+                - img "Bild 30" [ref=e100]
+            - button "Nächste Bilder anzeigen" [ref=e101] [cursor=pointer]:
+              - img [ref=e102]
+        - generic [ref=e104]:
+          - heading "Ausstattung" [level=2] [ref=e106]
+          - generic [ref=e107]:
+            - generic [ref=e108]:
+              - generic [ref=e109]: "Inklusive F.A.M. Autohaus Kiener Service Paket:"
+              - list [ref=e110]:
+                - listitem [ref=e111]: TÜV/AU NEU wenn Notwendig (mindestens 1 Jahr)
+                - listitem [ref=e112]: Inspektion NEU wenn Notwendig
+                - listitem [ref=e113]: Aufbereitung Innen und Außen
+                - listitem [ref=e114]: Karosseriecheck
+                - listitem [ref=e115]: Sicherheitscheck
+              - paragraph [ref=e116]: Gerne nehmen wir ihren Gebrauchtwagen in Zahlung und berechnen Ihnen ein individuelles Finanzierungsangebot, auch ohne Anzahlung
+            - generic [ref=e117]:
+              - generic [ref=e118]: Gebrauchtwagengarantie
+              - paragraph [ref=e119]: bis zu 60 Monate Gebrauchtwagengarantie möglich für Fahrzeuge mit einem max. Alter von 8 Jahren oder max. 150.000 KM Laufleistung (Deutschlandweit gültig, 1 Jahr inklusive erweiterbar bis zu 5 Jahren gegen geringen Aufpreis möglich, sprechen Sie uns an)
+            - generic [ref=e120]:
+              - generic [ref=e121]: Hinweise
+              - paragraph [ref=e122]: Unser Verkaufsteam berät Sie gerne. Wir freuen uns auf Sie!
+              - paragraph [ref=e123]: Zwischenverkauf und Irrtümer für dieses Angebot sind ausdrücklich vorbehalten. Ausschlaggebend sind einzig und allein die Vereinbarungen in der Auftragsbestätigung oder im Kaufvertrag. Den genauen Ausstattungsumfang erhalten Sie von unserem Verkaufspersonal. Bitte kontaktieren Sie uns. Dieses Inserat dient lediglich als Vorschau unseres Fahrzeuges und ist kein Bestandteil eines Kaufvertrages!
+      - generic [ref=e125]:
+        - heading "VW Golf VI Style Klima*S-Dach*Sitzh*Bluet*Allwetter" [level=1] [ref=e128]
+        - generic [ref=e130]: 5.490 €
+        - generic [ref=e131]:
+          - generic [ref=e132]:
+            - generic [ref=e133]: Erstzulassung
+            - generic [ref=e134]: "2011"
+          - generic [ref=e135]:
+            - generic [ref=e136]: Kilometerstand
+            - generic [ref=e137]: 160.400 km
+          - generic [ref=e138]:
+            - generic [ref=e139]: Kraftstoff
+            - generic [ref=e140]: Benzin
+        - generic [ref=e141]:
+          - link "Anfrage senden" [ref=e142] [cursor=pointer]:
+            - /url: kontakt.php?fahrzeug=446342664&titel=VW+Golf+VI+Style+Klima%2AS-Dach%2ASitzh%2ABluet%2AAllwetter
+            - img [ref=e143]
+            - text: Anfrage senden
+          - link "06203 - 9 30 24 50" [ref=e146] [cursor=pointer]:
+            - /url: tel:+4962039302450
+            - img [ref=e147]
+            - text: 06203 - 9 30 24 50
+          - link "Auf mobile.de ansehen" [ref=e149] [cursor=pointer]:
+            - /url: https://suchen.mobile.de/auto-inserat/vw-golf-vi-style-klima-s-dach-sitzh-bluet-allwetter-ladenburg/446342664.html?source=api
+            - img [ref=e150]
+            - text: Auf mobile.de ansehen
+        - generic [ref=e154]:
+          - generic [ref=e155]: "Fahrzeug teilen:"
+          - generic [ref=e156]:
+            - link "Per WhatsApp teilen" [ref=e157] [cursor=pointer]:
+              - /url: https://wa.me/?text=VW+Golf+VI+Style+Klima%2AS-Dach%2ASitzh%2ABluet%2AAllwetter+-+5.490+%E2%82%AC%20https%3A%2F%2Fazkiener.de%2Ffahrzeug.php%3Fid%3D446342664
+              - img [ref=e158]
+            - link "Auf Facebook teilen" [ref=e160] [cursor=pointer]:
+              - /url: https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fazkiener.de%2Ffahrzeug.php%3Fid%3D446342664
+              - img [ref=e161]
+            - link "Per E-Mail teilen" [ref=e163] [cursor=pointer]:
+              - /url: mailto:?subject=VW+Golf+VI+Style+Klima%2AS-Dach%2ASitzh%2ABluet%2AAllwetter&body=VW+Golf+VI+Style+Klima%2AS-Dach%2ASitzh%2ABluet%2AAllwetter+-+5.490+%E2%82%AC%20-%20https%3A%2F%2Fazkiener.de%2Ffahrzeug.php%3Fid%3D446342664
+              - img [ref=e164]
+            - button "Drucken" [ref=e167] [cursor=pointer]:
+              - img [ref=e168]
+        - generic [ref=e172]: "Fahrzeug-ID: 446342664"
+    - generic [ref=e174]:
+      - heading "Ähnliche Fahrzeuge" [level=2] [ref=e175]
+      - generic [ref=e176]:
+        - link "VW Tiguan Allrad DSG*Xenon*Navi*EPH*Sitzh*Bluet* VW Tiguan Allrad DSG*Xenon*Navi*EPH*Sitzh*Bluet* 13.990 € 2012 · 89.300 km · Petrol · Automatic_gear Details ansehen" [ref=e177] [cursor=pointer]:
+          - /url: fahrzeug.php?id=450112882
+          - img "VW Tiguan Allrad DSG*Xenon*Navi*EPH*Sitzh*Bluet*" [ref=e179]
+          - generic [ref=e180]:
+            - generic [ref=e181]:
+              - heading "VW Tiguan Allrad DSG*Xenon*Navi*EPH*Sitzh*Bluet*" [level=3] [ref=e182]
+              - generic [ref=e183]: 13.990 €
+            - paragraph [ref=e184]: 2012 · 89.300 km · Petrol · Automatic_gear
+            - generic [ref=e186]: Details ansehen
+        - link "VW Passat Variant VW Passat Variant 9.990 € 2011 · 126.500 km · Petrol · Manual_gear Details ansehen" [ref=e187] [cursor=pointer]:
+          - /url: fahrzeug.php?id=441844147
+          - img "VW Passat Variant" [ref=e189]
+          - generic [ref=e190]:
+            - generic [ref=e191]:
+              - heading "VW Passat Variant" [level=3] [ref=e192]
+              - generic [ref=e193]: 9.990 €
+            - paragraph [ref=e194]: 2011 · 126.500 km · Petrol · Manual_gear
+            - generic [ref=e196]: Details ansehen
+        - link "VW Passat Variant Passat Kombi Highline Navi*EPH*Sitzh*R-Kamera* VW Passat Variant Passat Kombi Highline Navi*EPH*Sitzh*R-Kamera* 11.990 € 2014 · 150.650 km · Diesel · Automatic_gear Details ansehen" [ref=e197] [cursor=pointer]:
+          - /url: fahrzeug.php?id=450291919
+          - img "VW Passat Variant Passat Kombi Highline Navi*EPH*Sitzh*R-Kamera*" [ref=e199]
+          - generic [ref=e200]:
+            - generic [ref=e201]:
+              - heading "VW Passat Variant Passat Kombi Highline Navi*EPH*Sitzh*R-Kamera*" [level=3] [ref=e202]
+              - generic [ref=e203]: 11.990 €
+            - paragraph [ref=e204]: 2014 · 150.650 km · Diesel · Automatic_gear
+            - generic [ref=e206]: Details ansehen
+        - link "SEAT Leon Sportstourer 1.5 TSI 85kW Style,5J.Garantie SEAT Leon Sportstourer 1.5 TSI 85kW Style,5J.Garantie 25.490 € 2026 · 20 km · Petrol · Manual_gear Details ansehen" [ref=e207] [cursor=pointer]:
+          - /url: fahrzeug.php?id=448787663
+          - img "SEAT Leon Sportstourer 1.5 TSI 85kW Style,5J.Garantie" [ref=e209]
+          - generic [ref=e210]:
+            - generic [ref=e211]:
+              - heading "SEAT Leon Sportstourer 1.5 TSI 85kW Style,5J.Garantie" [level=3] [ref=e212]
+              - generic [ref=e213]: 25.490 €
+            - paragraph [ref=e214]: 2026 · 20 km · Petrol · Manual_gear
+            - generic [ref=e216]: Details ansehen
+  - contentinfo [ref=e217]:
+    - generic [ref=e218]:
+      - generic [ref=e219]:
+        - generic [ref=e220]: Autozentrum Kiener
+        - paragraph [ref=e221]: Ihr Partner für Gebrauchtwagen, Service & Finanzierung in Ladenburg.
+      - generic [ref=e222]:
+        - generic [ref=e223]: Rechtliches
+        - list [ref=e224]:
+          - listitem [ref=e225]:
+            - link "Impressum" [ref=e226] [cursor=pointer]:
+              - /url: impressum.html
+          - listitem [ref=e227]:
+            - link "Datenschutz" [ref=e228] [cursor=pointer]:
+              - /url: datenschutz.html
+          - listitem [ref=e229]:
+            - button "Cookie-Einstellungen" [ref=e230] [cursor=pointer]
+      - generic [ref=e231]:
+        - generic [ref=e232]: Kontakt
+        - list [ref=e233]:
+          - listitem [ref=e234]:
+            - link "06203 - 9 30 24 50" [ref=e235] [cursor=pointer]:
+              - /url: tel:+4962039302450
+          - listitem [ref=e236]:
+            - link "0151 - 74 50 93 28" [ref=e237] [cursor=pointer]:
+              - /url: tel:+4915174509328
+          - listitem [ref=e238]:
+            - link "azkiener@gmx.de" [ref=e239] [cursor=pointer]:
+              - /url: mailto:azkiener@gmx.de
+          - listitem [ref=e240]: Wallstadter Straße 49/1 · 68526 Ladenburg
+      - generic [ref=e241]:
+        - generic [ref=e242]: Newsletter
+        - generic [ref=e243]:
+          - textbox "Ihre E-Mail" [ref=e244]
+          - button "Anmelden" [ref=e245] [cursor=pointer]
+    - generic [ref=e246]: © 2026 F.A.M. Autohaus Kiener GmbH & Co. KG
+  - button "Nach oben": ↑

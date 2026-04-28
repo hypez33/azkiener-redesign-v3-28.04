@@ -1,0 +1,349 @@
+- generic [active] [ref=e1]:
+  - link "Zum Inhalt springen" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - link "Zur Kontaktsektion springen" [ref=e3] [cursor=pointer]:
+    - /url: "#kontakt"
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link "Zur Startseite" [ref=e6] [cursor=pointer]:
+        - /url: index.html
+        - img "F.A.M. Autohaus Kiener Logo" [ref=e7]
+        - generic [ref=e8]:
+          - generic [ref=e9]: Autozentrum Kiener
+          - generic [ref=e10]: Der Gebrauchtwagen-Spezialist in Ladenburg
+      - button "Menü öffnen" [ref=e11] [cursor=pointer]:
+        - generic [ref=e12]: Menü
+    - dialog [ref=e17]:
+      - navigation "Mobile Navigation" [ref=e18]:
+        - link "Fahrzeuge" [ref=e19] [cursor=pointer]:
+          - /url: fahrzeuge.html
+        - link "Service" [ref=e20] [cursor=pointer]:
+          - /url: "#services"
+        - link "Finanzierung" [ref=e21] [cursor=pointer]:
+          - /url: "#finanzierung"
+        - link "Über uns" [ref=e22] [cursor=pointer]:
+          - /url: "#ueber"
+        - link "Kontakt" [ref=e23] [cursor=pointer]:
+          - /url: kontakt.php
+  - main [ref=e24]:
+    - region "Finden Sie Ihr nächstes Fahrzeug" [ref=e25]:
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - paragraph [ref=e30]: Autozentrum Kiener · Ladenburg
+          - heading "Finden Sie Ihr nächstes Fahrzeug" [level=1] [ref=e31]
+          - paragraph [ref=e32]: Fair · Geprüft · Sofort verfügbar
+          - paragraph [ref=e33]: Rund 50 Fahrzeuge vor Ort, Finanzierung auf Wunsch, Werkstatt & TÜV-Service aus einer Hand.
+          - generic [ref=e34]:
+            - link "Fahrzeuge ansehen" [ref=e35] [cursor=pointer]:
+              - /url: fahrzeuge.html
+            - link "Beratungstermin" [ref=e36] [cursor=pointer]:
+              - /url: kontakt.php
+        - generic [ref=e37]:
+          - link "mobile.de Bewertungen öffnen" [ref=e38] [cursor=pointer]:
+            - /url: https://www.mobile.de/bewertungen/FAMAutohausKienerGmbHCoKG
+            - text: 4,9 ★ · 339 Bewertungen
+          - generic [ref=e39]:
+            - strong [ref=e40]: 2000 m²
+            - generic [ref=e41]: Verkaufsfläche · TÜV & AU im Haus
+    - region "Kurzprofil" [ref=e42]:
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]: 50+
+          - paragraph [ref=e47]: Fahrzeuge sofort verfügbar
+        - generic [ref=e48]:
+          - generic [ref=e49]: "1989"
+          - paragraph [ref=e50]: Familienbetrieb mit Erfahrung
+        - generic [ref=e51]:
+          - generic [ref=e52]: HU/AU
+          - paragraph [ref=e53]: Werkstatt & Prüfservice im Haus
+    - region "Öffnungszeiten und Kontakt" [ref=e54]:
+      - generic [ref=e55]:
+        - generic [ref=e56]:
+          - paragraph [ref=e57]: Besuch planen
+          - heading "Öffnungszeiten und Kontakt" [level=2] [ref=e58]
+          - paragraph [ref=e59]: Probefahrten nach Vereinbarung möglich. Rufen Sie direkt an, schreiben Sie uns oder starten Sie die Route nach Ladenburg.
+          - link "Route planen" [ref=e60] [cursor=pointer]:
+            - /url: https://www.google.com/maps/dir/?api=1&destination=Wallstadter%20Stra%C3%9Fe%2049%2F1%2C%2068526%20Ladenburg
+        - generic [ref=e61]:
+          - heading "Öffnungszeiten" [level=3] [ref=e62]
+          - generic [ref=e63]:
+            - generic [ref=e64]:
+              - generic [ref=e65]: Montag-Freitag
+              - strong [ref=e66]: 09:00 - 18:00
+            - generic [ref=e67]:
+              - generic [ref=e68]: Samstag
+              - strong [ref=e69]: 09:00 - 13:00
+            - generic [ref=e70]:
+              - generic [ref=e71]: Sonntag
+              - strong [ref=e72]: geschlossen
+        - generic [ref=e73]:
+          - heading "Kontakt" [level=3] [ref=e74]
+          - generic [ref=e75]:
+            - link "Telefon 06203 - 9 30 24 50" [ref=e76] [cursor=pointer]:
+              - /url: tel:+4962039302450
+              - generic [ref=e77]: Telefon
+              - strong [ref=e78]: 06203 - 9 30 24 50
+            - link "Mobil 0151 - 74 50 93 28" [ref=e79] [cursor=pointer]:
+              - /url: tel:+4915174509328
+              - generic [ref=e80]: Mobil
+              - strong [ref=e81]: 0151 - 74 50 93 28
+            - link "E-Mail azkiener@gmx.de" [ref=e82] [cursor=pointer]:
+              - /url: mailto:azkiener@gmx.de
+              - generic [ref=e83]: E-Mail
+              - strong [ref=e84]: azkiener@gmx.de
+            - generic [ref=e85]:
+              - generic [ref=e86]: Adresse
+              - strong [ref=e87]:
+                - text: Wallstadter Straße 49/1
+                - text: 68526 Ladenburg
+    - region "Aktuelle Highlights" [ref=e88]:
+      - generic [ref=e89]:
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - paragraph [ref=e92]: Live Bestand
+            - heading "Aktuelle Highlights" [level=2] [ref=e93]
+          - generic [ref=e94]:
+            - button "Filter zurücksetzen" [ref=e95] [cursor=pointer]
+            - link "Alle Fahrzeuge" [ref=e96] [cursor=pointer]:
+              - /url: fahrzeuge.html
+        - generic [ref=e97]:
+          - searchbox "Fahrzeugsuche" [ref=e98]
+          - combobox "Kraftstoff filtern" [ref=e99]:
+            - option "Alle Kraftstoffe" [selected]
+            - option "Benzin"
+            - option "Diesel"
+            - option "Hybrid"
+            - option "Elektrisch"
+          - combobox "Sortierung auswählen" [ref=e100]:
+            - option "Preis ↑" [selected]
+            - option "Preis ↓"
+            - option "Kilometer ↑"
+            - option "Kilometer ↓"
+            - option "Baujahr ↓"
+            - option "Baujahr ↑"
+        - generic [ref=e101]:
+          - article [ref=e221]:
+            - generic [ref=e222]:
+              - link "VW Golf VI" [ref=e223] [cursor=pointer]:
+                - /url: fahrzeug.php?id=446342664
+                - img "VW Golf VI" [ref=e224]
+              - button "Nächstes Bild" [ref=e225] [cursor=pointer]:
+                - img [ref=e226]
+            - generic [ref=e259]:
+              - generic [ref=e260]:
+                - heading "VW Golf VI" [level=3] [ref=e261]
+                - generic [ref=e262]: 5.490 €
+              - paragraph [ref=e263]: 160 Tsd. km · Benzin
+              - paragraph [ref=e264]: Baujahr 2011
+              - generic [ref=e265]:
+                - generic [ref=e266]: Scheckheft · Garantie
+                - link "Details" [ref=e267] [cursor=pointer]:
+                  - /url: fahrzeug.php?id=446342664
+          - article [ref=e268]:
+            - generic [ref=e269]:
+              - link "SEAT Altea XL" [ref=e270] [cursor=pointer]:
+                - /url: fahrzeug.php?id=446262462
+                - img "SEAT Altea XL" [ref=e271]
+              - button "Nächstes Bild" [ref=e272] [cursor=pointer]:
+                - img [ref=e273]
+            - generic [ref=e314]:
+              - generic [ref=e315]:
+                - heading "SEAT Altea XL" [level=3] [ref=e316]
+                - generic [ref=e317]: 7.990 €
+              - paragraph [ref=e318]: 115 Tsd. km · Benzin
+              - paragraph [ref=e319]: Baujahr 2014
+              - generic [ref=e320]:
+                - generic [ref=e321]: Scheckheft · Garantie
+                - link "Details" [ref=e322] [cursor=pointer]:
+                  - /url: fahrzeug.php?id=446262462
+          - article [ref=e323]:
+            - generic [ref=e324]:
+              - link "MINI ONE_CLUBMAN One" [ref=e325] [cursor=pointer]:
+                - /url: fahrzeug.php?id=434351058
+                - img "MINI ONE_CLUBMAN One" [ref=e326]
+              - button "Nächstes Bild" [ref=e327] [cursor=pointer]:
+                - img [ref=e328]
+            - generic [ref=e350]:
+              - generic [ref=e351]:
+                - heading "MINI ONE_CLUBMAN One" [level=3] [ref=e352]
+                - generic [ref=e353]: 8.990 €
+              - paragraph [ref=e354]: 132 Tsd. km · Benzin
+              - paragraph [ref=e355]: Baujahr 2015
+              - generic [ref=e356]:
+                - generic [ref=e357]: Scheckheft · Garantie
+                - link "Details" [ref=e358] [cursor=pointer]:
+                  - /url: fahrzeug.php?id=434351058
+          - article [ref=e359]:
+            - generic [ref=e360]:
+              - link "OPEL Mokka Klima" [ref=e361] [cursor=pointer]:
+                - /url: fahrzeug.php?id=437064369
+                - img "OPEL Mokka Klima" [ref=e362]
+              - button "Nächstes Bild" [ref=e363] [cursor=pointer]:
+                - img [ref=e364]
+            - generic [ref=e387]:
+              - generic [ref=e388]:
+                - heading "OPEL Mokka Klima" [level=3] [ref=e389]
+                - generic [ref=e390]: 8.990 €
+              - paragraph [ref=e391]: 121 Tsd. km · Diesel
+              - paragraph [ref=e392]: Baujahr 2013
+              - generic [ref=e393]:
+                - generic [ref=e394]: Scheckheft · Garantie
+                - link "Details" [ref=e395] [cursor=pointer]:
+                  - /url: fahrzeug.php?id=437064369
+          - article [ref=e396]:
+            - generic [ref=e397]:
+              - link "SEAT Leon SC" [ref=e398] [cursor=pointer]:
+                - /url: fahrzeug.php?id=441940664
+                - img "SEAT Leon SC" [ref=e399]
+              - button "Nächstes Bild" [ref=e400] [cursor=pointer]:
+                - img [ref=e401]
+            - generic [ref=e424]:
+              - generic [ref=e425]:
+                - heading "SEAT Leon SC" [level=3] [ref=e426]
+                - generic [ref=e427]: 9.990 €
+              - paragraph [ref=e428]: 182 Tsd. km · Benzin
+              - paragraph [ref=e429]: Baujahr 2014
+              - generic [ref=e430]:
+                - generic [ref=e431]: Scheckheft · Garantie
+                - link "Details" [ref=e432] [cursor=pointer]:
+                  - /url: fahrzeug.php?id=441940664
+          - article [ref=e433]:
+            - generic [ref=e434]:
+              - link "PEUGEOT 308 SW" [ref=e435] [cursor=pointer]:
+                - /url: fahrzeug.php?id=433070576
+                - img "PEUGEOT 308 SW" [ref=e436]
+              - button "Nächstes Bild" [ref=e437] [cursor=pointer]:
+                - img [ref=e438]
+            - generic [ref=e461]:
+              - generic [ref=e462]:
+                - heading "PEUGEOT 308 SW" [level=3] [ref=e463]
+                - generic [ref=e464]: 9.990 €
+              - paragraph [ref=e465]: 103 Tsd. km · Benzin
+              - paragraph [ref=e466]: Baujahr 2015
+              - generic [ref=e467]:
+                - generic [ref=e468]: Scheckheft · Garantie
+                - link "Details" [ref=e469] [cursor=pointer]:
+                  - /url: fahrzeug.php?id=433070576
+        - button "Mehr laden" [ref=e471] [cursor=pointer]
+    - region "Professionelle Fahrzeugpflege und -wartung aus einer Hand" [ref=e108]:
+      - generic [ref=e109]:
+        - generic [ref=e110]:
+          - paragraph [ref=e111]: Service & Werkstatt
+          - heading "Professionelle Fahrzeugpflege und -wartung aus einer Hand" [level=2] [ref=e112]
+          - paragraph [ref=e113]: "Vom Kauf bis zum Service bleibt alles in Ladenburg: kurze Wege, klare Preise und direkte Ansprechpartner."
+        - generic [ref=e114]:
+          - article [ref=e115]:
+            - generic [ref=e116]: "01"
+            - generic [ref=e117]:
+              - heading "HU/AU & Eintragungen" [level=3] [ref=e118]
+              - paragraph [ref=e119]: Prüfung und Abnahme in Kooperation - alles aus einer Hand.
+          - article [ref=e120]:
+            - generic [ref=e121]: "02"
+            - generic [ref=e122]:
+              - heading "Inspektion & Wartung" [level=3] [ref=e123]
+              - paragraph [ref=e124]: Herstellerkonform, schnelle Termine, transparente Preise.
+          - article [ref=e125]:
+            - generic [ref=e126]: "03"
+            - generic [ref=e127]:
+              - heading "Glas & Smart Repair" [level=3] [ref=e128]
+              - paragraph [ref=e129]: Scheiben, Steinschlag, kleine Karosserieschäden effizient beheben.
+          - article [ref=e130]:
+            - generic [ref=e131]: "04"
+            - generic [ref=e132]:
+              - heading "Ankauf / Inzahlungnahme" [level=3] [ref=e133]
+              - paragraph [ref=e134]: Faires Angebot - auch ohne Neukauf.
+    - region "Finanzierung zu günstigen Konditionen" [ref=e135]:
+      - generic [ref=e136]:
+        - generic [ref=e137]:
+          - paragraph [ref=e138]: Flexible Finanzierung
+          - heading "Finanzierung zu günstigen Konditionen" [level=2] [ref=e139]
+          - paragraph [ref=e140]: Auch ohne Anzahlung möglich. Individuelles Angebot - transparent und schnell.
+          - generic [ref=e141]:
+            - generic [ref=e142]:
+              - strong [ref=e143]: Flexible Laufzeiten
+              - generic [ref=e144]: Von 12 bis 84 Monate
+            - generic [ref=e145]:
+              - strong [ref=e146]: Optionale Garantie
+              - generic [ref=e147]: Gebrauchtwagen-Garantie bis 60 Monate
+            - generic [ref=e148]:
+              - strong [ref=e149]: Schnelle Zusage
+              - generic [ref=e150]: Direkt vor Ort - unkompliziert
+          - link "Beratung anfragen" [ref=e151] [cursor=pointer]:
+            - /url: kontakt.php
+        - complementary "Beispielrechnung" [ref=e152]:
+          - heading "Beispielrechnung" [level=3] [ref=e153]
+          - paragraph [ref=e154]: Unverbindliches Beispiel
+          - generic [ref=e155]:
+            - generic [ref=e156]:
+              - generic [ref=e157]: Fahrzeugpreis
+              - strong [ref=e158]: 11.990 €
+            - generic [ref=e159]:
+              - generic [ref=e160]: Anzahlung
+              - strong [ref=e161]: 0 €
+            - generic [ref=e162]:
+              - generic [ref=e163]: Laufzeit
+              - strong [ref=e164]: 48 Monate
+            - generic [ref=e165]:
+              - generic [ref=e166]: Monatsrate (Beispiel)
+              - strong [ref=e167]: ≈ 270 €*
+          - generic [ref=e168]: "*Unverbindliches Beispiel. Effektiver Jahreszins je Bonität. Alle Angaben ohne Gewähr."
+    - region "Familienunternehmen mit über 30 Jahren Erfahrung." [ref=e169]:
+      - generic [ref=e170]:
+        - figure [ref=e171]:
+          - img "Autohaus Impression" [ref=e172]
+        - generic [ref=e173]:
+          - paragraph [ref=e174]: Über uns
+          - heading "Familienunternehmen mit über 30 Jahren Erfahrung." [level=2] [ref=e175]
+          - paragraph [ref=e176]: Transparenz, Qualität und persönliche Beratung.
+          - generic [ref=e177]:
+            - generic [ref=e178]:
+              - generic [ref=e179]: "01"
+              - strong [ref=e180]: Große Fahrzeugauswahl
+              - paragraph [ref=e181]: Rund 50 geprüfte Fahrzeuge ständig verfügbar auf 2000 m² Ausstellungsfläche
+            - generic [ref=e182]:
+              - generic [ref=e183]: "02"
+              - strong [ref=e184]: Eigene Werkstatt
+              - paragraph [ref=e185]: Werkstatt & Prüfservices im Haus - TÜV/AU, Wartung und Reparaturen
+            - generic [ref=e186]:
+              - generic [ref=e187]: "03"
+              - strong [ref=e188]: Familienbetrieb seit 1989
+              - paragraph [ref=e189]: Persönliche Beratung, faire Preise und langfristige Kundenbeziehungen
+  - contentinfo [ref=e190]:
+    - generic [ref=e191]:
+      - generic [ref=e192]:
+        - generic [ref=e193]: Autozentrum Kiener
+        - paragraph [ref=e194]: Ihr Partner für Gebrauchtwagen, Service & Finanzierung in Ladenburg.
+      - generic [ref=e195]:
+        - generic [ref=e196]: Rechtliches
+        - list [ref=e197]:
+          - listitem [ref=e198]:
+            - link "Impressum" [ref=e199] [cursor=pointer]:
+              - /url: impressum.html
+          - listitem [ref=e200]:
+            - link "Datenschutz" [ref=e201] [cursor=pointer]:
+              - /url: datenschutz.html
+          - listitem [ref=e202]:
+            - button "Cookie-Einstellungen" [ref=e203] [cursor=pointer]
+      - generic [ref=e204]:
+        - generic [ref=e205]: Kontakt
+        - list [ref=e206]:
+          - listitem [ref=e207]:
+            - link "06203 - 9 30 24 50" [ref=e208] [cursor=pointer]:
+              - /url: tel:+4962039302450
+          - listitem [ref=e209]:
+            - link "0151 - 74 50 93 28" [ref=e210] [cursor=pointer]:
+              - /url: tel:+4915174509328
+          - listitem [ref=e211]:
+            - link "azkiener@gmx.de" [ref=e212] [cursor=pointer]:
+              - /url: mailto:azkiener@gmx.de
+          - listitem [ref=e213]: Wallstadter Straße 49/1 · 68526 Ladenburg
+      - generic [ref=e214]:
+        - generic [ref=e215]: Newsletter
+        - generic [ref=e216]:
+          - textbox "Newsletter E-Mail" [ref=e217]:
+            - /placeholder: Ihre E-Mail
+          - button "Anmelden" [ref=e218] [cursor=pointer]
+        - status
+    - generic [ref=e219]: "Besucher: gesamt 11.758 · letzte 30 Tage 986"
+    - generic [ref=e220]: © 2026 F.A.M. Autohaus Kiener GmbH & Co. KG
+  - button "Nach oben": ↑

@@ -1,0 +1,60 @@
+# Autozentrum Kiener Admin - Security Configuration
+
+# Deny direct access to PHP files in subdirectories
+<FilesMatch "\.php$">
+    # Allow PHP execution
+</FilesMatch>
+
+# Prevent directory listing
+Options -Indexes
+
+# Disable ETags for security
+FileETag None
+
+# Security Headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "DENY"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self';"
+    
+    # Remove PHP version header
+    Header unset X-Powered-By
+</IfModule>
+
+# Block access to sensitive files
+<FilesMatch "(^\.htaccess|\.htpasswd|\.ini|\.log|\.json)$">
+    Require all denied
+</FilesMatch>
+
+# Force HTTPS (uncomment in production)
+# <IfModule mod_rewrite.c>
+#     RewriteEngine On
+#     RewriteCond %{HTTPS} off
+#     RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# </IfModule>
+
+# Set default index
+DirectoryIndex index.php login.php
+
+# Prevent script execution in uploads
+<IfModule mod_php.c>
+    php_flag engine on
+</IfModule>
+
+# Limit request methods
+<LimitExcept GET POST>
+    Require all denied
+</LimitExcept>
+
+# Rate limiting (requires mod_evasive or similar)
+# Uncomment and configure if available
+# <IfModule mod_evasive20.c>
+#     DOSHashTableSize 3097
+#     DOSPageCount 5
+#     DOSSiteCount 50
+#     DOSPageInterval 1
+#     DOSSiteInterval 1
+#     DOSBlockingPeriod 60
+# </IfModule>

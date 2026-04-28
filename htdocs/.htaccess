@@ -1,0 +1,245 @@
+# Autozentrum Kiener – Webroot (Apache 2.4 / IONOS)
+# Ziel: konservative Absicherung ohne /api/ oder /admin/ zu beschädigen.
+
+# A) Directory Listing aus
+Options -Indexes
+
+# B) Dotfiles & sensible Dateien blocken
+# Hinweis: <Files>/<FilesMatch> matchen den Dateinamen (nicht den Pfad).
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
+
+# Explizit sensible Root-Dateien (defense-in-depth)
+<FilesMatch "^(composer\.(json|lock))$">
+    Require all denied
+</FilesMatch>
+
+# Backups/Locks/Exports/Configs blocken (falls versehentlich im Webroot)
+<FilesMatch "\.(bak|lock|type|sql|log|ini|yml|yaml)$">
+    Require all denied
+</FilesMatch>
+
+
+
+# C) Sensible Ordner blocken (wenn im Webroot vorhanden)
+# In diesem Projekt existieren /storage/ und /cron/ unterhalb von htdocs/.
+<IfModule mod_alias.c>
+    # VCS-Ordner (wenn versehentlich mitdeployt)
+    RedirectMatch 403 "^/(?:\.git|\.svn)(?:/|$)"
+
+    # Sensible Ordner im Webroot
+    RedirectMatch 403 "^/storage(?:/|$)"
+    RedirectMatch 403 "^/cron(?:/|$)"
+    RedirectMatch 403 "^/logs(?:/|$)"
+
+    # Terminbuchung API (serverseitig blocken, System ist deaktiviert)
+    RedirectMatch 403 "^/api/admin/slots\.php$"
+
+    # Explizit blocken: SMTP Debug Script (liegt in /lib/)
+    RedirectMatch 403 "^/lib/test_smtp\.php$"
+</IfModule>
+
+# D) HTTPS erzwingen
+# Leitet alle HTTP-Requests auf HTTPS um
+# Berücksichtigt auch Proxies/CDNs (X-Forwarded-Proto)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+</IfModule>
+
+# E) Security Header (nur wenn mod_headers verfügbar)
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+
+    # Content Security Policy (CSP) - Ausgewogene Sicherheit ohne Funktionalität zu brechen
+    # img-src: Erlaubt Bilder von eigener Domain, Data-URLs, und externe Bildquellen (mobile.de, etc.)
+    # script-src: Erlaubt Scripts von eigener Domain, inline und Tailwind CDN
+    # style-src: Erlaubt Styles von eigener Domain, inline und Google Fonts
+    # font-src: Erlaubt Fonts von Google Fonts
+    # connect-src: Erlaubt AJAX zu eigener Domain
+    # frame-src: Erlaubt Google Maps iframes
+    Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.tailwindcss.com; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self'; frame-src 'self' https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'"
+</IfModule>
+
+# F) Upload Limits / PHP Settings
+# IONOS nutzt häufig PHP-FPM; php_value/php_flag kann in .htaccess deaktiviert sein.
+# Falls dein Hosting es erlaubt, könntest du z.B. setzen:
+# php_value upload_max_filesize 10M
+# php_value post_max_size 10M
+
+# ============================================
+# PERFORMANCE OPTIMIZATIONS
+# ============================================
+
+# G) GZIP COMPRESSION
+<IfModule mod_deflate.c>
+  # Compress HTML, CSS, JavaScript, Text, XML and fonts
+  AddOutputFilterByType DEFLATE application/javascript
+  AddOutputFilterByType DEFLATE application/json
+  AddOutputFilterByType DEFLATE application/rss+xml
+  AddOutputFilterByType DEFLATE application/vnd.ms-fontobject
+  AddOutputFilterByType DEFLATE application/x-font-ttf
+  AddOutputFilterByType DEFLATE application/x-javascript
+  AddOutputFilterByType DEFLATE application/xhtml+xml
+  AddOutputFilterByType DEFLATE application/xml
+  AddOutputFilterByType DEFLATE font/opentype
+  AddOutputFilterByType DEFLATE font/otf
+  AddOutputFilterByType DEFLATE font/ttf
+  AddOutputFilterByType DEFLATE image/svg+xml
+  AddOutputFilterByType DEFLATE image/x-icon
+  AddOutputFilterByType DEFLATE text/css
+  AddOutputFilterByType DEFLATE text/html
+  AddOutputFilterByType DEFLATE text/javascript
+  AddOutputFilterByType DEFLATE text/plain
+  AddOutputFilterByType DEFLATE text/xml
+
+  # Remove browser bugs (only needed for really old browsers)
+  BrowserMatch ^Mozilla/4 gzip-only-text/html
+  BrowserMatch ^Mozilla/4\.0[678] no-gzip
+  BrowserMatch \bMSIE !no-gzip !gzip-only-text/html
+  Header append Vary User-Agent
+</IfModule>
+
+# H) BROWSER CACHING
+<IfModule mod_expires.c>
+  ExpiresActive On
+
+  # Default expiration: 1 week
+  ExpiresDefault "access plus 1 week"
+
+  # HTML (1 hour - häufige Änderungen)
+  ExpiresByType text/html "access plus 1 hour"
+
+  # CSS and JavaScript (1 Monat - mit Versionierung)
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType application/x-javascript "access plus 1 month"
+
+  # Bilder (1 Jahr)
+  ExpiresByType image/jpg "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/gif "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+
+  # Fonts (1 Jahr)
+  ExpiresByType font/ttf "access plus 1 year"
+  ExpiresByType font/otf "access plus 1 year"
+  ExpiresByType font/woff "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType application/font-woff "access plus 1 year"
+  ExpiresByType application/vnd.ms-fontobject "access plus 1 year"
+
+  # PDF, Videos, Audio (1 Monat)
+  ExpiresByType application/pdf "access plus 1 month"
+  ExpiresByType video/mp4 "access plus 1 month"
+  ExpiresByType audio/mpeg "access plus 1 month"
+
+  # JSON Data (1 Stunde)
+  ExpiresByType application/json "access plus 1 hour"
+</IfModule>
+
+# I) Cache-Control Headers (erweitert)
+<IfModule mod_headers.c>
+  # CSS und JavaScript mit Versionierung
+  <FilesMatch "\.(css|js)$">
+    Header set Cache-Control "public, max-age=2592000, immutable"
+  </FilesMatch>
+
+  # Bilder
+  <FilesMatch "\.(jpg|jpeg|png|gif|svg|webp|ico)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+
+  # Fonts
+  <FilesMatch "\.(woff|woff2|ttf|otf|eot)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+
+  # HTML - kurzes Caching
+  <FilesMatch "\.(html|htm|php)$">
+    Header set Cache-Control "public, max-age=3600, must-revalidate"
+  </FilesMatch>
+
+  # Service Worker - kein Caching
+  <FilesMatch "sw\.js$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+    Header set Pragma "no-cache"
+    Header set Expires 0
+  </FilesMatch>
+</IfModule>
+
+# J) ETAG OPTIMIZATION
+<IfModule mod_headers.c>
+  # Remove ETags (wenn Last-Modified Header vorhanden ist)
+  Header unset ETag
+</IfModule>
+FileETag None
+
+# K) KEEPALIVE
+<IfModule mod_headers.c>
+  Header set Connection keep-alive
+</IfModule>
+
+# L) MIME TYPES
+<IfModule mod_mime.c>
+  # JavaScript
+  AddType application/javascript js mjs
+  AddType application/json json
+
+  # Web Fonts
+  AddType font/woff woff
+  AddType font/woff2 woff2
+  AddType font/ttf ttf
+  AddType font/otf otf
+  AddType application/vnd.ms-fontobject eot
+
+  # Images
+  AddType image/svg+xml svg svgz
+  AddType image/webp webp
+  AddType image/x-icon ico
+
+  # Character encodings
+  AddDefaultCharset utf-8
+  AddCharset utf-8 .html .css .js .xml .json .rss .atom
+</IfModule>
+
+# M) WEBP IMAGE SUPPORT
+<IfModule mod_rewrite.c>
+  # Check if browser supports WebP
+  RewriteCond %{HTTP_ACCEPT} image/webp
+
+  # Check if WebP version exists
+  RewriteCond %{REQUEST_FILENAME}.webp -f
+
+  # Serve WebP image instead
+  RewriteRule ^(.+)\.(jpe?g|png)$ $1.$2.webp [T=image/webp,E=accept:1,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Vary: Accept for WebP
+  <FilesMatch "\.(jpe?g|png)$">
+    Header append Vary Accept
+  </FilesMatch>
+</IfModule>
+
+# N) PHP OPTIMIZATION (falls PHP als Apache-Modul läuft)
+<IfModule mod_php.c>
+  # Output buffering
+  php_value output_buffering 4096
+
+  # Expose PHP version (sicherheitshalber auf Off)
+  php_flag expose_php Off
+
+  # Session settings
+  php_value session.cache_limiter nocache
+  php_value session.cache_expire 180
+</IfModule>

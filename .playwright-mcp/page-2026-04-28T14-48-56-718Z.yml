@@ -1,0 +1,94 @@
+- generic [active] [ref=e1]:
+  - link "Zum Inhalt springen" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - link "Zur Startseite" [ref=e5] [cursor=pointer]:
+        - /url: index.html
+        - img "F.A.M. Autohaus Kiener Logo" [ref=e6]
+        - generic [ref=e7]:
+          - generic [ref=e8]: Autozentrum Kiener
+          - generic [ref=e9]: Der Gebrauchtwagen-Spezialist in Ladenburg
+      - navigation "Hauptnavigation" [ref=e10]:
+        - link "Service" [ref=e11] [cursor=pointer]:
+          - /url: index.html#services
+        - link "Finanzierung" [ref=e12] [cursor=pointer]:
+          - /url: index.html#finanzierung
+        - link "Über uns" [ref=e13] [cursor=pointer]:
+          - /url: index.html#ueber
+        - link "Fahrzeuge" [ref=e14] [cursor=pointer]:
+          - /url: fahrzeuge.html
+        - link "Kontakt" [ref=e15] [cursor=pointer]:
+          - /url: kontakt.php
+  - main [ref=e16]:
+    - region "Aktuelle Fahrzeuge" [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - generic [ref=e20]:
+            - paragraph [ref=e21]: Live Bestand
+            - heading "Aktuelle Fahrzeuge" [level=2] [ref=e22]
+          - generic [ref=e23]:
+            - button "Filter zurücksetzen" [ref=e24] [cursor=pointer]
+            - link "Beratung" [ref=e25] [cursor=pointer]:
+              - /url: kontakt.php
+        - generic [ref=e26]:
+          - searchbox "Fahrzeugsuche" [ref=e27]
+          - combobox "Kraftstoff filtern" [ref=e28]:
+            - option "Alle Kraftstoffe" [selected]
+            - option "Benzin"
+            - option "Diesel"
+            - option "Hybrid"
+            - option "Elektrisch"
+          - combobox "Sortierung auswählen" [ref=e29]:
+            - option "Preis ↑" [selected]
+            - option "Preis ↓"
+            - option "Kilometer ↑"
+            - option "Kilometer ↓"
+            - option "Baujahr ↓"
+            - option "Baujahr ↑"
+        - generic [ref=e30]:
+          - article [ref=e31]
+          - article [ref=e32]
+          - article [ref=e33]
+          - article [ref=e34]
+          - article [ref=e35]
+          - article [ref=e36]
+  - contentinfo [ref=e37]:
+    - generic [ref=e38]:
+      - generic [ref=e39]:
+        - generic [ref=e40]: Autozentrum Kiener
+        - paragraph [ref=e41]: Ihr Partner für Gebrauchtwagen, Service & Finanzierung in Ladenburg.
+      - generic [ref=e42]:
+        - generic [ref=e43]: Rechtliches
+        - list [ref=e44]:
+          - listitem [ref=e45]:
+            - link "Impressum" [ref=e46] [cursor=pointer]:
+              - /url: impressum.html
+          - listitem [ref=e47]:
+            - link "Datenschutz" [ref=e48] [cursor=pointer]:
+              - /url: datenschutz.html
+          - listitem [ref=e49]:
+            - button "Cookie-Einstellungen" [ref=e50] [cursor=pointer]
+      - generic [ref=e51]:
+        - generic [ref=e52]: Kontakt
+        - list [ref=e53]:
+          - listitem [ref=e54]:
+            - link "06203 - 9 30 24 50" [ref=e55] [cursor=pointer]:
+              - /url: tel:+4962039302450
+          - listitem [ref=e56]:
+            - link "0151 - 74 50 93 28" [ref=e57] [cursor=pointer]:
+              - /url: tel:+4915174509328
+          - listitem [ref=e58]:
+            - link "azkiener@gmx.de" [ref=e59] [cursor=pointer]:
+              - /url: mailto:azkiener@gmx.de
+          - listitem [ref=e60]: Wallstadter Straße 49/1 · 68526 Ladenburg
+      - generic [ref=e61]:
+        - generic [ref=e62]: Newsletter
+        - generic [ref=e63]:
+          - textbox "Newsletter E-Mail" [ref=e64]:
+            - /placeholder: Ihre E-Mail
+          - button "Anmelden" [ref=e65] [cursor=pointer]
+        - status
+    - generic [ref=e66]: "Besucher: gesamt — · letzte 30 Tage —"
+    - generic [ref=e67]: © 2026 F.A.M. Autohaus Kiener GmbH & Co. KG
+  - button "Nach oben": ↑

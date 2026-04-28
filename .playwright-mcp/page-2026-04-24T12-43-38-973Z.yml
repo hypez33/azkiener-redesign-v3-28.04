@@ -1,0 +1,21 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - img [ref=e6]
+    - heading "Admin-Bereich" [level=1] [ref=e8]
+    - paragraph [ref=e9]: Autozentrum Kiener
+  - generic [ref=e10]:
+    - generic [ref=e11]:
+      - generic [ref=e12]:
+        - generic [ref=e13]: Benutzername
+        - textbox "Benutzername" [active] [ref=e14]:
+          - /placeholder: admin
+      - generic [ref=e15]:
+        - generic [ref=e16]: Passwort
+        - textbox "Passwort" [ref=e17]:
+          - /placeholder: ••••••••
+      - button "Anmelden" [ref=e18] [cursor=pointer]
+    - link "← Zurück zur Website" [ref=e19] [cursor=pointer]:
+      - /url: /
+    - generic [ref=e20]:
+      - img [ref=e21]
+      - text: Sichere Verbindung · Zugriff wird protokolliert

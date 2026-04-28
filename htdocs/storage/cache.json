@@ -1,0 +1,49 @@
+{
+  "ts": 1734393600,
+  "data": [
+    {
+      "adId": "test-001",
+      "title": "BMW 3er - Test mit Galerie",
+      "price": 25000,
+      "priceLabel": "25.000 €",
+      "specs": "50.000 km · Benzin · Automatik",
+      "fuel": "Benzin",
+      "km": 50000,
+      "year": 2020,
+      "img": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800",
+        "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800",
+        "https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=800",
+        "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?w=800"
+      ]
+    },
+    {
+      "adId": "test-002",
+      "title": "Audi A4 - Mehrere Bilder Test",
+      "price": 32000,
+      "priceLabel": "32.000 €",
+      "specs": "35.000 km · Diesel · Automatik",
+      "fuel": "Diesel",
+      "km": 35000,
+      "year": 2021,
+      "img": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800",
+      "images": [
+        "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800",
+        "https://images.unsplash.com/photo-1614200187524-dc4b892acf16?w=800",
+        "https://images.unsplash.com/photo-1610768764270-790fbec18178?w=800"
+      ]
+    },
+    {
+      "adId": "test-003",
+      "title": "Mercedes C-Klasse - Nur ein Bild",
+      "price": 28000,
+      "priceLabel": "28.000 €",
+      "specs": "60.000 km · Benzin · Automatik",
+      "fuel": "Benzin",
+      "km": 60000,
+      "year": 2019,
+      "img": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800"
+    }
+  ]
+}

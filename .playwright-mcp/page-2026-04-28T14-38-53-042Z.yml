@@ -1,0 +1,252 @@
+- generic [active] [ref=e1]:
+  - link "Zum Inhalt springen" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - link "Zur Kontaktsektion springen" [ref=e3] [cursor=pointer]:
+    - /url: "#kontakt"
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link "Zur Startseite" [ref=e6] [cursor=pointer]:
+        - /url: index.html
+        - img "F.A.M. Autohaus Kiener Logo" [ref=e7]
+        - generic [ref=e8]:
+          - generic [ref=e9]: Autozentrum Kiener
+          - generic [ref=e10]: Der Gebrauchtwagen-Spezialist in Ladenburg
+      - navigation "Hauptnavigation" [ref=e11]:
+        - link "Fahrzeuge" [ref=e12] [cursor=pointer]:
+          - /url: fahrzeuge.html
+        - link "Service" [ref=e13] [cursor=pointer]:
+          - /url: "#services"
+        - link "Finanzierung" [ref=e14] [cursor=pointer]:
+          - /url: "#finanzierung"
+        - link "Über uns" [ref=e15] [cursor=pointer]:
+          - /url: "#ueber"
+        - link "Kontakt" [ref=e16] [cursor=pointer]:
+          - /url: kontakt.php
+  - main [ref=e17]:
+    - region "Finden Sie Ihr nächstes Fahrzeug" [ref=e18]:
+      - generic [ref=e22]:
+        - paragraph [ref=e23]: Autozentrum Kiener · Ladenburg
+        - heading "Finden Sie Ihr nächstes Fahrzeug" [level=1] [ref=e24]
+        - paragraph [ref=e25]: Fair · Geprüft · Sofort verfügbar
+        - paragraph [ref=e26]: Rund 50 Fahrzeuge vor Ort, Finanzierung auf Wunsch, Werkstatt & TÜV-Service aus einer Hand.
+        - generic "Kurzinfos zum Autozentrum Kiener" [ref=e27]:
+          - link "mobile.de Bewertungen öffnen" [ref=e28] [cursor=pointer]:
+            - /url: https://www.mobile.de/bewertungen/FAMAutohausKienerGmbHCoKG
+            - generic [ref=e29]: 4.9 ★ · 339 Bewertungen
+          - strong [ref=e31]: 2000 m² Verkaufsfläche
+          - strong [ref=e33]: TÜV & AU im Haus
+        - generic [ref=e34]:
+          - link "Fahrzeuge ansehen" [ref=e35] [cursor=pointer]:
+            - /url: fahrzeuge.html
+          - link "Anfahrt zu Autozentrum Kiener auf Google Maps öffnen" [ref=e36] [cursor=pointer]:
+            - /url: https://www.google.com/maps/dir/?api=1&destination=Wallstadter%20Stra%C3%9Fe%2049%2F1%2C%2068526%20Ladenburg
+            - text: Anfahrt
+          - link "Beratungstermin" [ref=e37] [cursor=pointer]:
+            - /url: kontakt.php
+          - link "Anrufen" [ref=e38] [cursor=pointer]:
+            - /url: tel:+4962039302450
+    - region "Kurzprofil" [ref=e39]:
+      - generic [ref=e41]:
+        - generic [ref=e42]:
+          - generic [ref=e43]: 50+
+          - paragraph [ref=e44]: Fahrzeuge sofort verfügbar
+        - generic [ref=e45]:
+          - generic [ref=e46]: "1989"
+          - paragraph [ref=e47]: Familienbetrieb mit Erfahrung
+        - generic [ref=e48]:
+          - generic [ref=e49]: HU/AU
+          - paragraph [ref=e50]: Werkstatt & Prüfservice im Haus
+    - region "Öffnungszeiten und Kontakt" [ref=e51]:
+      - generic [ref=e52]:
+        - generic [ref=e53]:
+          - paragraph [ref=e54]: Besuch planen
+          - heading "Öffnungszeiten und Kontakt" [level=2] [ref=e55]
+          - paragraph [ref=e56]: Probefahrten nach Vereinbarung möglich. Rufen Sie direkt an, schreiben Sie uns oder starten Sie die Route nach Ladenburg.
+          - link "Route planen" [ref=e57] [cursor=pointer]:
+            - /url: https://www.google.com/maps/dir/?api=1&destination=Wallstadter%20Stra%C3%9Fe%2049%2F1%2C%2068526%20Ladenburg
+        - generic [ref=e58]:
+          - heading "Öffnungszeiten" [level=3] [ref=e59]
+          - generic [ref=e60]:
+            - generic [ref=e61]:
+              - generic [ref=e62]: Montag-Freitag
+              - strong [ref=e63]: 09:00 - 18:00
+            - generic [ref=e64]:
+              - generic [ref=e65]: Samstag
+              - strong [ref=e66]: 09:00 - 13:00
+            - generic [ref=e67]:
+              - generic [ref=e68]: Sonntag
+              - strong [ref=e69]: geschlossen
+        - generic [ref=e70]:
+          - heading "Kontakt" [level=3] [ref=e71]
+          - generic [ref=e72]:
+            - link "Telefon 06203 - 9 30 24 50" [ref=e73] [cursor=pointer]:
+              - /url: tel:+4962039302450
+              - generic [ref=e74]: Telefon
+              - strong [ref=e75]: 06203 - 9 30 24 50
+            - link "Mobil 0151 - 74 50 93 28" [ref=e76] [cursor=pointer]:
+              - /url: tel:+4915174509328
+              - generic [ref=e77]: Mobil
+              - strong [ref=e78]: 0151 - 74 50 93 28
+            - link "E-Mail azkiener@gmx.de" [ref=e79] [cursor=pointer]:
+              - /url: mailto:azkiener@gmx.de
+              - generic [ref=e80]: E-Mail
+              - strong [ref=e81]: azkiener@gmx.de
+            - generic [ref=e82]:
+              - generic [ref=e83]: Adresse
+              - strong [ref=e84]:
+                - text: Wallstadter Straße 49/1
+                - text: 68526 Ladenburg
+    - region "Aktuelle Highlights" [ref=e85]:
+      - generic [ref=e86]:
+        - generic [ref=e87]:
+          - generic [ref=e88]:
+            - paragraph [ref=e89]: Live Bestand
+            - heading "Aktuelle Highlights" [level=2] [ref=e90]
+          - generic [ref=e91]:
+            - button "Filter zurücksetzen" [ref=e92] [cursor=pointer]
+            - link "Alle Fahrzeuge" [ref=e93] [cursor=pointer]:
+              - /url: fahrzeuge.html
+        - generic [ref=e94]:
+          - searchbox "Fahrzeugsuche" [ref=e95]
+          - combobox "Kraftstoff filtern" [ref=e96]:
+            - option "Alle Kraftstoffe" [selected]
+            - option "Benzin"
+            - option "Diesel"
+            - option "Hybrid"
+            - option "Elektrisch"
+          - combobox "Sortierung auswählen" [ref=e97]:
+            - option "Preis ↑" [selected]
+            - option "Preis ↓"
+            - option "Kilometer ↑"
+            - option "Kilometer ↓"
+            - option "Baujahr ↓"
+            - option "Baujahr ↑"
+        - generic [ref=e98]:
+          - article [ref=e99]
+          - article [ref=e100]
+          - article [ref=e101]
+          - article [ref=e102]
+          - article [ref=e103]
+          - article [ref=e104]
+    - region "Professionelle Fahrzeugpflege und -wartung aus einer Hand" [ref=e105]:
+      - generic [ref=e106]:
+        - generic [ref=e107]:
+          - paragraph [ref=e108]: Service & Werkstatt
+          - heading "Professionelle Fahrzeugpflege und -wartung aus einer Hand" [level=2] [ref=e109]
+          - paragraph [ref=e110]: "Vom Kauf bis zum Service bleibt alles in Ladenburg: kurze Wege, klare Preise und direkte Ansprechpartner."
+        - generic [ref=e111]:
+          - article [ref=e112]:
+            - generic [ref=e113]: "01"
+            - generic [ref=e114]:
+              - heading "HU/AU & Eintragungen" [level=3] [ref=e115]
+              - paragraph [ref=e116]: Prüfung und Abnahme in Kooperation - alles aus einer Hand.
+          - article [ref=e117]:
+            - generic [ref=e118]: "02"
+            - generic [ref=e119]:
+              - heading "Inspektion & Wartung" [level=3] [ref=e120]
+              - paragraph [ref=e121]: Herstellerkonform, schnelle Termine, transparente Preise.
+          - article [ref=e122]:
+            - generic [ref=e123]: "03"
+            - generic [ref=e124]:
+              - heading "Glas & Smart Repair" [level=3] [ref=e125]
+              - paragraph [ref=e126]: Scheiben, Steinschlag, kleine Karosserieschäden effizient beheben.
+          - article [ref=e127]:
+            - generic [ref=e128]: "04"
+            - generic [ref=e129]:
+              - heading "Ankauf / Inzahlungnahme" [level=3] [ref=e130]
+              - paragraph [ref=e131]: Faires Angebot - auch ohne Neukauf.
+    - region "Finanzierung zu günstigen Konditionen" [ref=e132]:
+      - generic [ref=e133]:
+        - generic [ref=e134]:
+          - paragraph [ref=e135]: Flexible Finanzierung
+          - heading "Finanzierung zu günstigen Konditionen" [level=2] [ref=e136]
+          - paragraph [ref=e137]: Auch ohne Anzahlung möglich. Individuelles Angebot - transparent und schnell.
+          - generic [ref=e138]:
+            - generic [ref=e139]:
+              - strong [ref=e140]: Flexible Laufzeiten
+              - generic [ref=e141]: Von 12 bis 84 Monate
+            - generic [ref=e142]:
+              - strong [ref=e143]: Optionale Garantie
+              - generic [ref=e144]: Gebrauchtwagen-Garantie bis 60 Monate
+            - generic [ref=e145]:
+              - strong [ref=e146]: Schnelle Zusage
+              - generic [ref=e147]: Direkt vor Ort - unkompliziert
+          - link "Beratung anfragen" [ref=e148] [cursor=pointer]:
+            - /url: kontakt.php
+        - complementary "Beispielrechnung" [ref=e149]:
+          - heading "Beispielrechnung" [level=3] [ref=e150]
+          - paragraph [ref=e151]: Unverbindliches Beispiel
+          - generic [ref=e152]:
+            - generic [ref=e153]:
+              - generic [ref=e154]: Fahrzeugpreis
+              - strong [ref=e155]: 11.990 €
+            - generic [ref=e156]:
+              - generic [ref=e157]: Anzahlung
+              - strong [ref=e158]: 0 €
+            - generic [ref=e159]:
+              - generic [ref=e160]: Laufzeit
+              - strong [ref=e161]: 48 Monate
+            - generic [ref=e162]:
+              - generic [ref=e163]: Monatsrate (Beispiel)
+              - strong [ref=e164]: ≈ 270 €*
+          - generic [ref=e165]: "*Unverbindliches Beispiel. Effektiver Jahreszins je Bonität. Alle Angaben ohne Gewähr."
+    - region "Familienunternehmen mit über 30 Jahren Erfahrung." [ref=e166]:
+      - generic [ref=e167]:
+        - figure [ref=e168]:
+          - img "Autohaus Impression" [ref=e169]
+        - generic [ref=e170]:
+          - paragraph [ref=e171]: Über uns
+          - heading "Familienunternehmen mit über 30 Jahren Erfahrung." [level=2] [ref=e172]
+          - paragraph [ref=e173]: Transparenz, Qualität und persönliche Beratung.
+          - generic [ref=e174]:
+            - generic [ref=e175]:
+              - generic [ref=e176]: "01"
+              - strong [ref=e177]: Große Fahrzeugauswahl
+              - paragraph [ref=e178]: Rund 50 geprüfte Fahrzeuge ständig verfügbar auf 2000 m² Ausstellungsfläche
+            - generic [ref=e179]:
+              - generic [ref=e180]: "02"
+              - strong [ref=e181]: Eigene Werkstatt
+              - paragraph [ref=e182]: Werkstatt & Prüfservices im Haus - TÜV/AU, Wartung und Reparaturen
+            - generic [ref=e183]:
+              - generic [ref=e184]: "03"
+              - strong [ref=e185]: Familienbetrieb seit 1989
+              - paragraph [ref=e186]: Persönliche Beratung, faire Preise und langfristige Kundenbeziehungen
+  - contentinfo [ref=e187]:
+    - generic [ref=e188]:
+      - generic [ref=e189]:
+        - generic [ref=e190]: Autozentrum Kiener
+        - paragraph [ref=e191]: Ihr Partner für Gebrauchtwagen, Service & Finanzierung in Ladenburg.
+      - generic [ref=e192]:
+        - generic [ref=e193]: Rechtliches
+        - list [ref=e194]:
+          - listitem [ref=e195]:
+            - link "Impressum" [ref=e196] [cursor=pointer]:
+              - /url: impressum.html
+          - listitem [ref=e197]:
+            - link "Datenschutz" [ref=e198] [cursor=pointer]:
+              - /url: datenschutz.html
+          - listitem [ref=e199]:
+            - button "Cookie-Einstellungen" [ref=e200] [cursor=pointer]
+      - generic [ref=e201]:
+        - generic [ref=e202]: Kontakt
+        - list [ref=e203]:
+          - listitem [ref=e204]:
+            - link "06203 - 9 30 24 50" [ref=e205] [cursor=pointer]:
+              - /url: tel:+4962039302450
+          - listitem [ref=e206]:
+            - link "0151 - 74 50 93 28" [ref=e207] [cursor=pointer]:
+              - /url: tel:+4915174509328
+          - listitem [ref=e208]:
+            - link "azkiener@gmx.de" [ref=e209] [cursor=pointer]:
+              - /url: mailto:azkiener@gmx.de
+          - listitem [ref=e210]: Wallstadter Straße 49/1 · 68526 Ladenburg
+      - generic [ref=e211]:
+        - generic [ref=e212]: Newsletter
+        - generic [ref=e213]:
+          - textbox "Newsletter E-Mail" [ref=e214]:
+            - /placeholder: Ihre E-Mail
+          - button "Anmelden" [ref=e215] [cursor=pointer]
+        - status
+    - generic [ref=e216]: "Besucher: gesamt — · letzte 30 Tage —"
+    - generic [ref=e217]: © 2026 F.A.M. Autohaus Kiener GmbH & Co. KG
+  - button "Nach oben": ↑

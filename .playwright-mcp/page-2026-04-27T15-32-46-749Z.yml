@@ -1,0 +1,135 @@
+- generic [active] [ref=e1]:
+  - link "Zum Inhalt springen" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - link "Zur Kontaktsektion springen" [ref=e3] [cursor=pointer]:
+    - /url: "#kontakt"
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - link "Zur Startseite" [ref=e6] [cursor=pointer]:
+        - /url: index.html
+        - img "F.A.M. Autohaus Kiener Logo" [ref=e7]
+        - generic [ref=e8]:
+          - generic [ref=e9]: Autozentrum Kiener
+          - generic [ref=e10]: Der Gebrauchtwagen-Spezialist in Ladenburg
+      - navigation "Hauptnavigation" [ref=e11]:
+        - link "Fahrzeuge" [ref=e12] [cursor=pointer]:
+          - /url: fahrzeuge.html
+        - link "Service" [ref=e13] [cursor=pointer]:
+          - /url: index.html#services
+        - link "Finanzierung" [ref=e14] [cursor=pointer]:
+          - /url: index.html#finanzierung
+        - link "Über uns" [ref=e15] [cursor=pointer]:
+          - /url: index.html#ueber
+        - link "Kontakt" [ref=e16] [cursor=pointer]:
+          - /url: kontakt.php
+  - generic [ref=e18]:
+    - navigation "Breadcrumb" [ref=e19]:
+      - link "Startseite" [ref=e20] [cursor=pointer]:
+        - /url: index.html
+      - generic [ref=e21]: ›
+      - generic [ref=e22]: Kontakt
+    - heading "Kontaktieren Sie uns" [level=1] [ref=e23]
+    - paragraph [ref=e24]: Haben Sie Fragen zu unseren Fahrzeugen oder möchten Sie einen Termin vereinbaren? Wir sind gerne für Sie da!
+  - main [ref=e25]:
+    - generic [ref=e27]:
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - heading "Nachricht senden" [level=2] [ref=e30]
+          - paragraph [ref=e31]: Füllen Sie das Formular aus und wir melden uns bei Ihnen.
+        - generic [ref=e33]:
+          - text: Website
+          - textbox [ref=e34]
+          - generic [ref=e35]:
+            - generic [ref=e36]:
+              - generic [ref=e37]: Name *
+              - textbox "Name *" [ref=e38]:
+                - /placeholder: Max Mustermann
+            - generic [ref=e39]:
+              - generic [ref=e40]: E-Mail *
+              - textbox "E-Mail *" [ref=e41]:
+                - /placeholder: max@beispiel.de
+          - generic [ref=e42]:
+            - generic [ref=e43]:
+              - generic [ref=e44]: Telefon
+              - textbox "Telefon" [ref=e45]:
+                - /placeholder: 0123 456789
+            - generic [ref=e46]:
+              - generic [ref=e47]: Betreff
+              - combobox "Betreff" [ref=e48]:
+                - option "Bitte wählen..." [selected]
+                - option "Allgemeine Anfrage"
+                - option "Frage zu einem Fahrzeug"
+                - option "Finanzierungsanfrage"
+                - option "Fahrzeug verkaufen"
+                - option "Sonstiges"
+          - generic [ref=e49]:
+            - generic [ref=e50]: Ihre Nachricht *
+            - textbox "Ihre Nachricht *" [ref=e51]:
+              - /placeholder: Wie können wir Ihnen helfen?
+          - generic [ref=e53]:
+            - checkbox "Ich habe die Datenschutzerklärung gelesen und stimme der Verarbeitung meiner Daten zu. *" [ref=e54] [cursor=pointer]
+            - generic [ref=e55] [cursor=pointer]:
+              - text: Ich habe die
+              - link "Datenschutzerklärung" [ref=e56]:
+                - /url: datenschutz.html
+              - text: gelesen und stimme der Verarbeitung meiner Daten zu. *
+          - generic [ref=e57]:
+            - generic [ref=e58]: "Sicherheitsfrage: Was ist 8 + 5? *"
+            - 'spinbutton "Sicherheitsfrage: Was ist 8 + 5? *" [ref=e59]'
+          - button "Nachricht absenden" [ref=e61] [cursor=pointer]:
+            - img [ref=e62]
+            - text: Nachricht absenden
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - generic [ref=e68]:
+            - text: Diese Karte wird erst geladen, wenn die Cookies akzeptiert wurden.
+            - button "Cookies erlauben um Karte einzublenden" [ref=e69] [cursor=pointer]
+          - generic [ref=e71]:
+            - generic [ref=e72]:
+              - img [ref=e74]
+              - generic [ref=e77]:
+                - heading "Adresse" [level=4] [ref=e78]
+                - paragraph [ref=e79]:
+                  - text: Wallstadter Str. 49/1
+                  - text: 68526 Ladenburg
+            - generic [ref=e80]:
+              - img [ref=e82]
+              - generic [ref=e85]:
+                - heading "Öffnungszeiten" [level=4] [ref=e86]
+                - table [ref=e87]:
+                  - rowgroup [ref=e88]:
+                    - row "Mo - Fr 09:00 - 18:00" [ref=e89]:
+                      - cell "Mo - Fr" [ref=e90]
+                      - cell "09:00 - 18:00" [ref=e91]
+                    - row "Samstag 09:00 - 13:00" [ref=e92]:
+                      - cell "Samstag" [ref=e93]
+                      - cell "09:00 - 13:00" [ref=e94]
+                    - row "Sonntag Geschlossen" [ref=e95]:
+                      - cell "Sonntag" [ref=e96]
+                      - cell "Geschlossen" [ref=e97]
+        - link "Route planen" [ref=e99] [cursor=pointer]:
+          - /url: https://www.google.com/maps/dir/?api=1&destination=Wallstadter+Stra%C3%9Fe+49%2F1%2C+68526+Ladenburg
+          - img [ref=e100]
+          - text: Route planen
+  - contentinfo [ref=e102]:
+    - generic [ref=e103]:
+      - generic [ref=e104]:
+        - generic [ref=e105]:
+          - paragraph [ref=e106]: Autozentrum Kiener
+          - paragraph [ref=e107]: Wallstadter Straße 49/1, 68526 Ladenburg
+        - generic [ref=e108]:
+          - link "Impressum" [ref=e109] [cursor=pointer]:
+            - /url: impressum.html
+          - link "Datenschutz" [ref=e110] [cursor=pointer]:
+            - /url: datenschutz.html
+      - paragraph [ref=e112]: © 2025 Autozentrum Kiener. Alle Rechte vorbehalten.
+  - dialog "Cookie Hinweis" [ref=e113]:
+    - generic [ref=e114]:
+      - paragraph [ref=e115]:
+        - text: Wir verwenden Cookies, um die Website zuverlässig zu betreiben. Optionale Cookies (Präferenzen, Analyse, Marketing) setzen wir nur mit Ihrer Einwilligung.
+        - link "Details" [ref=e116] [cursor=pointer]:
+          - /url: datenschutz.html#cookies
+      - generic [ref=e117]:
+        - button "Einstellungen" [ref=e118] [cursor=pointer]
+        - button "Nur notwendige" [ref=e119] [cursor=pointer]
+        - button "Alle akzeptieren" [ref=e120] [cursor=pointer]
