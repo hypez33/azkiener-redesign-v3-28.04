@@ -13476,3 +13476,5 @@
 {"timestamp":"2026-04-28T15:26:06+00:00","event":"inventory_sync_error","data":{"run_id":"a8fa5432fd75","error":"HTTP 401:","code":401}}
 {"timestamp":"2026-04-28T15:30:30+00:00","event":"http_error","data":{"url":"https://services.mobile.de/search-api/search?customerNumber=&page.size=100&sort.field=modificationTime&sort.order=DESCENDING&country=DE","code":401,"body":"","duration_ms":99}}
 {"timestamp":"2026-04-28T15:30:30+00:00","event":"inventory_sync_error","data":{"run_id":"e36dca6155b4","error":"HTTP 401:","code":401}}
+{"timestamp":"2026-04-28T15:36:26+00:00","event":"http_error","data":{"url":"https://services.mobile.de/search-api/search?customerNumber=&page.size=100&sort.field=modificationTime&sort.order=DESCENDING&country=DE","code":401,"body":"","duration_ms":72}}
+{"timestamp":"2026-04-28T15:36:26+00:00","event":"inventory_sync_error","data":{"run_id":"78291a4bb11e","error":"HTTP 401:","code":401}}
